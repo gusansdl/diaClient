@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "diaclient",
+	"version": "1.0.1",
+	"name": "DiaClient",
+	"description": "DiaCore client nametag renderer",
+	"authors": ["Mundo"],
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"org.mundo.diaclient.DiaClientMod"
+		]
+	},
+	"mixins": [
+		{
+			"config": "diaclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
